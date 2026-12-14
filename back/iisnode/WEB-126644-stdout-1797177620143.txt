@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+Server running on \\.\pipe\1447f610-94a9-4eca-b293-4975bed86223

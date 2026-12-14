@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server running on \\.\pipe\d0f10c4e-7423-448d-89fc-ae1a80ca9b23

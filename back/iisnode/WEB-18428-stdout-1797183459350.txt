@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Server running on \\.\pipe\8304eab3-18ca-44be-ad58-1a5f78917f74

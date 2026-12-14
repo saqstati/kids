@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+Server running on \\.\pipe\017f5da0-1a4b-4f44-91ae-6f4ad0b0bff9
