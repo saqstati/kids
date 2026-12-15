@@ -37,49 +37,49 @@ const MainIndicators = ({ language }) => {
       {(() => {
         const rows = [
           {
-            ka: "18 წლამდე ასაკის მოსახლეობის რიცხოვნობა, კაცი (2025, 1 იანვრის მდგომარეობით)",
-            en: "Total population under 18, persons (2025, as of 1 January)",
-            value: "842 465",
+            ka: "18 წლამდე ასაკის მოსახლეობის რიცხოვნობა, კაცი (2026, 1 იანვრის მდგომარეობით)",
+            en: "Total population under 18, persons (2026, as of 1 January)",
+            value: "922 159",
           },
           {
-            ka: "ბავშვების პროცენტული წილი მთლიან მოსახლეობაში, % (2025, 1 იანვრის მდგომარეობით)",
-            en: "Percentage of children as a share of the total population, % (2025, as of 1 January)",
-            value: "22.7",
+            ka: "ბავშვების პროცენტული წილი მთლიან მოსახლეობაში, % (2026, 1 იანვრის მდგომარეობით)",
+            en: "Percentage of children as a share of the total population, % (2026, as of 1 January)",
+            value: "23.4",
           },
           {
-            ka: "შობადობის ჯამობრივი კოეფიციენტი (2024)",
-            en: "Total fertility rate (2024)",
-            value: "1.7",
+            ka: "შობადობის ჯამობრივი კოეფიციენტი (2025)",
+            en: "Total fertility rate (2025)",
+            value: "1.5",
           },
           {
-            ka: "შობადობის ასაკობრივი კოეფიციენტი, 18 წლამდე ასაკის (2024)",
-            en: "Age-specific fertility rate under 18 (2024)",
-            value: "6.2",
+            ka: "შობადობის ასაკობრივი კოეფიციენტი, 18 წლამდე ასაკის (2025)",
+            en: "Age-specific fertility rate under 18 (2025)",
+            value: "3.5",
           },
           {
-            ka: "ცოცხლად დაბადებულთა რიცხოვნობა, კაცი (2024)",
-            en: "Number of live births, persons (2024)",
-            value: "39 483",
+            ka: "ცოცხლად დაბადებულთა რიცხოვნობა, კაცი (2025)",
+            en: "Number of live births, persons (2025)",
+            value: "37 867",
           },
           {
-            ka: "სქესთა რაოდენობრივი თანაფარდობა დაბადებისას (ბიჭი 100 გოგონაზე) (2024)",
-            en: "Sex ratio at birth (male births per 100 female births) (2024)",
-            value: "110.8",
+            ka: "სქესთა რაოდენობრივი თანაფარდობა დაბადებისას (ბიჭი 100 გოგონაზე) (2025)",
+            en: "Sex ratio at birth (male births per 100 female births) (2025)",
+            value: "110.2",
           },
           {
-            ka: "20-24 წლის ასაკის ქალების პროცენტული წილი, რომლებიც პირველად დაქორწინდნენ ან დაიწყეს ცხოვრება პარტნიორთან 18 წლის ასაკამდე, % (2024)",
-            en: "Proportion of women aged 20-24 years who were married or in a union before age 18, % (2024)",
-            value: "6.9",
+            ka: "20-24 წლის ასაკის ქალების პროცენტული წილი, რომლებიც პირველად დაქორწინდნენ ან დაიწყეს ცხოვრება პარტნიორთან 18 წლის ასაკამდე, % (2025)",
+            en: "Proportion of women aged 20-24 years who were married or in a union before age 18, % (2025)",
+            value: "13.9",
           },
           {
-            ka: "20-24 წლის ასაკის ქალების პროცენტული წილი, რომლებიც პირველად დაქორწინდნენ ან დაიწყეს ცხოვრება პარტნიორთან 15 წლის ასაკამდე, % (2024)",
-            en: "Proportion of women aged 20-24 years who were married or in a union before age 15, % (2024)",
-            value: "0.4",
+            ka: "20-24 წლის ასაკის ქალების პროცენტული წილი, რომლებიც პირველად დაქორწინდნენ ან დაიწყეს ცხოვრება პარტნიორთან 15 წლის ასაკამდე, % (2025)",
+            en: "Proportion of women aged 20-24 years who were married or in a union before age 15, % (2025)",
+            value: "0.3",
           },
           {
-            ka: "ჩვილ ბავშვთა მოკვდაობის კოეფიციენტი (1 000 დაბადებულზე), ‰ (2024)",
-            en: "Infant mortality rate (per 1,000 live births), ‰ (2024)",
-            value: "7.4",
+            ka: "ჩვილ ბავშვთა მოკვდაობის კოეფიციენტი (1 000 დაბადებულზე), ‰ (2025)",
+            en: "Infant mortality rate (per 1,000 live births), ‰ (2025)",
+            value: "7.6",
           },
           {
             ka: "2-17 წლის ბავშვების პროცენტული წილი, ვისაც მინიმუმ ერთ სფეროში აქვს ფუნქციონირების სირთულე, % (2022)",
@@ -117,9 +117,9 @@ const MainIndicators = ({ language }) => {
             value: "6.0",
           },
           {
-            ka: "ამჟამად დაქორწინებული ან პარტნიორთან მცხოვრები 15-49 წლის იმ ქალთა პროპორციული წილი, ვინც სექსუალურ ურთიერთობებთან, კონტრაცეპტივების გამოყენებასთან და რეპროდუქციული ჯანმრთელობის დაცვასთან დაკავშირებით, საკუთარ, ინფორმირებულ გადაწყვეტილებას იღებს, % (2024)",
-            en: "Percentage of women age 15-49 years currently married or in union who make their own informed decisions regarding sexual relations, contraceptive use and health care, % (2024)",
-            value: "87.9",
+            ka: "ამჟამად დაქორწინებული ან პარტნიორთან მცხოვრები 15-49 წლის იმ ქალთა პროპორციული წილი, ვინც სექსუალურ ურთიერთობებთან, კონტრაცეპტივების გამოყენებასთან და რეპროდუქციული ჯანმრთელობის დაცვასთან დაკავშირებით, საკუთარ, ინფორმირებულ გადაწყვეტილებას იღებს, % (2025)",
+            en: "Percentage of women age 15-49 years currently married or in union who make their own informed decisions regarding sexual relations, contraceptive use and health care, % (2025)",
+            value: "79.2",
           },
           {
             ka: "ამჟამად დაქორწინებული ან პარტნიორთან მცხოვრები 15-19 წლის იმ ქალთა პროპორციული წილი, ვინც სექსუალურ ურთიერთობებთან, კონტრაცეპტივების გამოყენებასთან და რეპროდუქციული ჯანმრთელობის დაცვასთან დაკავშირებით, საკუთარ, ინფორმირებულ გადაწყვეტილებას იღებს, % (2018)",
@@ -127,69 +127,69 @@ const MainIndicators = ({ language }) => {
             value: "66.3",
           },
           {
-            ka: "ქალების პროცენტული წილი, რომლებმაც ორსულობის დროს მიიღეს 4 და მეტი ანტენატალური ვიზიტი, (2024)",
-            en: "Antenatal care 4+ visits - percentage of women attended at least four times during pregnancy by any provider (2024)",
-            value: "84.0",
+            ka: "ქალების პროცენტული წილი, რომლებმაც ორსულობის დროს მიიღეს 4 და მეტი ანტენატალური ვიზიტი, (2025)",
+            en: "Antenatal care 4+ visits - percentage of women attended at least four times during pregnancy by any provider (2025)",
+            value: "87.0",
           },
           {
-            ka: "18 წლამდე ქალების წილი, რომლებმაც მიიღეს პაპილომავირუსის (HPV) ვაქცინის ბოლო დოზა, % (2024)",
-            en: "Percentage of females who received the last dose of human papillomavirus (HPV) vaccine per national schedule, % (2024)",
-            value: "13.0",
+            ka: "18 წლამდე ქალების წილი, რომლებმაც მიიღეს პაპილომავირუსის (HPV) ვაქცინის ბოლო დოზა, % (2025)",
+            en: "Percentage of females who received the last dose of human papillomavirus (HPV) vaccine per national schedule, % (2025)",
+            value: "12.0",
           },
           {
             ka: "DTP ვაქცინის მე-3 დოზა (ჩვილი ბავშვები), % (2023)",
             en: "Third dose of DTP-containing vaccine (infants), % (2023)",
-            value: "88.0",
+            value: "86.0",
           },
           {
             ka: "PCV ვაქცინის მე-3 დოზა (ჩვილი ბავშვები), % (2023)",
             en: "Third dose of PCV containing vaccine (infants), % (2023)",
-            value: "86.0",
+            value: "77.0",
           },
           {
             ka: "MCV2 ვაქცინის მე-2 დოზა (18 წლამდე მოსახლეობა) % (2023)",
             en: "MCV2 vaccine second dose (population under 18), % (2023)",
-            value: "86.0",
+            value: "80.0",
           },
           {
-            ka: "მოზარდების (10-19 წლის) მოკვდაობის კოეფიციენტი, ‰ (2024)",
-            en: "Adolescent (aged 10-19 years) mortality rate, ‰ (2024)",
-            value: "0.32",
+            ka: "მოზარდების (10-19 წლის) მოკვდაობის კოეფიციენტი, ‰ (2025)",
+            en: "Adolescent (aged 10-19 years) mortality rate, ‰ (2025)",
+            value: "0.29",
           },
           {
-            ka: "დედათა მოკვდაობის კოეფიციენტი (100 000 დაბადებულზე), (2024)",
-            en: "Maternal mortality ratio (per 100,000 live births), (2024)",
-            value: "25.3",
+            ka: "დედათა მოკვდაობის კოეფიციენტი (100 000 დაბადებულზე), (2025)",
+            en: "Maternal mortality ratio (per 100,000 live births), (2025)",
+            value: "18.5",
           },
           {
-            ka: "კვალიფიციური სამედიცინო პერსონალის მიერ მიღებული მშობიარობების წილი, % (2024)",
-            en: "Skilled birth attendant – percentage of deliveries attended by skilled health personnel, % (2024)",
+            ka: "კვალიფიციური სამედიცინო პერსონალის მიერ მიღებული მშობიარობების წილი, % (2025)",
+            en: "Skilled birth attendant – percentage of deliveries attended by skilled health personnel, % (2025)",
             value: "99.8",
           },
           {
-            ka: "5 წლამდე ასაკის ბავშვთა მოკვდაობის კოეფიციენტი, ‰ (2024)",
-            en: "Under-five mortality rate, ‰ (2024)",
-            value: "8.6",
+            ka: "5 წლამდე ასაკის ბავშვთა მოკვდაობის კოეფიციენტი, ‰ (2025)",
+            en: "Under-five mortality rate, ‰ (2025)",
+            value: "9.1",
           },
           {
-            ka: "ნეონატალური სიკვდილიანობის მაჩვენებელი (1 000 დაბადებულზე), ‰ (2024)",
-            en: "Neonatal mortality rate (per 1000 live births), ‰ (2024)",
-            value: "5.0",
+            ka: "ნეონატალური სიკვდილიანობის მაჩვენებელი (1 000 დაბადებულზე), ‰ (2025)",
+            en: "Neonatal mortality rate (per 1000 live births), ‰ (2025)",
+            value: "4.9",
           },
           {
-            ka: "მოზარდების შობადობის კოეფიციენტები (15-19 წლის ასაკობრივი ჯგუფის ქალების მიერ დაბადებული ბავშვების საშუალო რაოდენობა ამავე ასაკობრივი ჯგუფის 1 000 ქალზე), (2024)",
-            en: "Adolescent birth rate (number of live births to women aged 15-19 per 1,000 women in that age group), (2024)",
-            value: "17.6",
+            ka: "მოზარდების შობადობის კოეფიციენტები (15-19 წლის ასაკობრივი ჯგუფის ქალების მიერ დაბადებული ბავშვების საშუალო რაოდენობა ამავე ასაკობრივი ჯგუფის 1 000 ქალზე), (2025)",
+            en: "Adolescent birth rate (number of live births to women aged 15-19 per 1,000 women in that age group), (2025)",
+            value: "12.3",
           },
           {
-            ka: "ანემიის გავრცელება 15-24 წლის ორსულ ქალებში, % (2024)",
-            en: "Prevalence of anaemia in women aged 15-24 years, by pregnancy status, % (2024)",
-            value: "36.2",
+            ka: "ანემიის გავრცელება 15-24 წლის ორსულ ქალებში, % (2025)",
+            en: "Prevalence of anaemia in women aged 15-24 years, by pregnancy status, % (2025)",
+            value: "31.5",
           },
           {
-            ka: "ანემიის გავრცელება 15-49 წლის ორსულ ქალებში, % (2024)",
-            en: "Prevalence of anaemia in women aged 15-49 years, by pregnancy status, % (2024)",
-            value: "34.3",
+            ka: "ანემიის გავრცელება 15-49 წლის ორსულ ქალებში, % (2025)",
+            en: "Prevalence of anaemia in women aged 15-49 years, by pregnancy status, % (2025)",
+            value: "31.6",
           },
           {
             ka: "36-59 თვის ასაკის ბავშვების პროცენტული წილი, რომლებიც დადიოდნენ საბავშვო ბაღში, % (2018)",
@@ -237,29 +237,29 @@ const MainIndicators = ({ language }) => {
             value: "89.6",
           },
           {
-            ka: "ახალგაზრდების (15-29 წლის) პროცენტული წილი, რომლებიც არ სწავლობენ, არ არიან დასაქმებულები და არ გადიან ტრენინგებს, % (2024)",
-            en: "Share of youth (aged 15-29 years) not in education, employment or training, % (2024)",
-            value: "24.1",
+            ka: "ახალგაზრდების (15-29 წლის) პროცენტული წილი, რომლებიც არ სწავლობენ, არ არიან დასაქმებულები და არ გადიან ტრენინგებს, % (2025)",
+            en: "Share of youth (aged 15-29 years) not in education, employment or training, % (2025)",
+            value: "23.4",
           },
           {
-            ka: "ახალგაზრდების (15-24 წლის) პროცენტული წილი, რომლებიც არ სწავლობენ, არ არიან დასაქმებულები და არ გადიან ტრენინგებს, % (2024)",
-            en: "Share of youth (aged 15-24 years) not in education, employment or training, % (2024)",
-            value: "17.5",
+            ka: "ახალგაზრდების (15-24 წლის) პროცენტული წილი, რომლებიც არ სწავლობენ, არ არიან დასაქმებულები და არ გადიან ტრენინგებს, % (2025)",
+            en: "Share of youth (aged 15-24 years) not in education, employment or training, % (2025)",
+            value: "17.6",
           },
           {
-            ka: "სკოლების უზრუნველყოფა ძირითადი სერვისით (ელექტროენერგია; ინტერნეტი; კომპიუტერები; ადაპტირებული ინფრასტრუქტურა; სასმელი წყალი; საპირფარეშოები; ხელსაბანები (WASH)), % (2024)",
-            en: "Providing schools with main services (schools with access to electricity; access to the internet for pedagogical purposes; access to computers; adapted infrastructure and materials for students with disabilities, basic drinking water services, basic hygiene services, basic sanitation services and basic drinking water services (WASH)), % (2024)",
+            ka: "სკოლების უზრუნველყოფა ძირითადი სერვისით (ელექტროენერგია; ინტერნეტი; კომპიუტერები; ადაპტირებული ინფრასტრუქტურა; სასმელი წყალი; საპირფარეშოები; ხელსაბანები (WASH)), % (2025)",
+            en: "Providing schools with main services (schools with access to electricity; access to the internet for pedagogical purposes; access to computers; adapted infrastructure and materials for students with disabilities, basic drinking water services, basic hygiene services, basic sanitation services and basic drinking water services (WASH)), % (2025)",
             value: "100.0",
           },
           {
-            ka: "0-17 წლის ასაკის მოსახლეობის პროცენტული წილი, რომელიც იღებს საარსებო შემწეობას ან/და სოციალურ პაკეტს, % (2024)",
-            en: "Percentage of the population aged 0-17 in the population of the corresponding age covered by subsistence allowance and/or social package, % (2024)",
-            value: "34.7",
+            ka: "0-17 წლის ასაკის მოსახლეობის პროცენტული წილი, რომელიც იღებს საარსებო შემწეობას ან/და სოციალურ პაკეტს, % (2025)",
+            en: "Percentage of the population aged 0-17 in the population of the corresponding age covered by subsistence allowance and/or social package, % (2025)",
+            value: "35.7",
           },
           {
-            ka: "სოციალური პაკეტის მიმღებ 0-17 წლის შშმ პირთა რიცხოვნობა, კაცი (2024)",
-            en: "The number of children aged 0-17 with disabilities receiving social package, persons (2024)",
-            value: "17 206",
+            ka: "სოციალური პაკეტის მიმღებ 0-17 წლის შშმ პირთა რიცხოვნობა, კაცი (2025)",
+            en: "The number of children aged 0-17 with disabilities receiving social package, persons (2025)",
+            value: "18 756",
           },
           {
             ka: "0-17 წლის ასაკის ბავშვების პროცენტული წილი, რომლებიც ცხოვრობენ ორივე მშობელთან ერთად, % (2018)",
@@ -267,19 +267,19 @@ const MainIndicators = ({ language }) => {
             value: "81.2",
           },
           {
-            ka: "ბავშვების (0-17 წლის) რიცხოვნობა რეზიდენტული მეთვალყურეობის ქვეშ, კაცი (2024)",
-            en: "Number of children (aged 0-17) in residential care, persons (2024)",
-            value: "289",
+            ka: "ბავშვების (0-17 წლის) რიცხოვნობა რეზიდენტული მეთვალყურეობის ქვეშ, კაცი (2025)",
+            en: "Number of children (aged 0-17) in residential care, persons (2025)",
+            value: "249.0",
           },
           {
-            ka: "ბავშვების (0-17 წლის) რიცხოვნობა ოჯახზე დაფუძნებულ ზრუნვაში, კაცი (2024)",
-            en: "Number of children (aged 0-17) in family-based care, persons (2024)",
-            value: "1 910",
+            ka: "ბავშვების (0-17 წლის) რიცხოვნობა ოჯახზე დაფუძნებულ ზრუნვაში, კაცი (2025)",
+            en: "Number of children (aged 0-17) in family-based care, persons (2025)",
+            value: "1875.0",
           },
           {
-            ka: "სიღარიბის აბსოლუტურ ზღვარს ქვევით მყოფი 0-17 წლის მოსახლეობის წილი, % (2024)",
-            en: "Proportion of population aged 0-17 living below the national poverty line, % (2024)",
-            value: "12.1",
+            ka: "სიღარიბის აბსოლუტურ ზღვარს ქვევით მყოფი 0-17 წლის მოსახლეობის წილი, % (2025)",
+            en: "Proportion of population aged 0-17 living below the national poverty line, % (2025)",
+            value: "9.2",
           },
           {
             ka: "0-17 წლის ბავშვების მატერიალური და სოციალური დანაკლისის ინდექსი, % (2022)",
@@ -327,14 +327,14 @@ const MainIndicators = ({ language }) => {
             value: "1.7",
           },
           {
-            ka: "6-17 წლის მოსახლეობის წილი, ვინც ფლობს მობილურ ტელეფონს, % (2025)",
-            en: "Proportion of individuals aged 6-17 who own a mobile telephone, % (2025)",
-            value: "77.5",
+            ka: "6-17 წლის მოსახლეობის წილი, ვინც ფლობს მობილურ ტელეფონს, % (2026)",
+            en: "Proportion of individuals aged 6-17 who own a mobile telephone, % (2026)",
+            value: "78.9",
           },
           {
-            ka: "6-17 წლის ასაკის მოსახლეობის წილი, ვინც გამოიყენა ინტერნეტი ბოლო 3 თვის განმავლობაში, % (2025)",
-            en: "Proportion of individuals aged 6-17 years using the Internet within last 3 months, % (2025)",
-            value: "97.6",
+            ka: "6-17 წლის ასაკის მოსახლეობის წილი, ვინც გამოიყენა ინტერნეტი ბოლო 3 თვის განმავლობაში, % (2026)",
+            en: "Proportion of individuals aged 6-17 years using the Internet within last 3 months, % (2026)",
+            value: "97.5",
           },
           {
             ka: "15-24 წლის ასაკის ოდესმე პარტნიორულ ურთიერთობაში მყოფი ქალებისა და გოგონების პროცენტული წილი, რომელთა მიმართ ადგილი ჰქონდა ფიზიკურ, სექსუალურ ან ფსიქოლოგიურ ძალადობას, ბოლო 12 თვის მანძილზე, % (2022)",
@@ -362,17 +362,16 @@ const MainIndicators = ({ language }) => {
             value: "32.5",
           },
           {
-            ka: "ჯანდაცვის წილი მთლიანი ბიუჯეტის ხარჯებში, % (2024)",
-            en: "proportion of total government spending on health, % (2024)",
-            value: "7.6",
+            ka: "ჯანდაცვის წილი მთლიანი ბიუჯეტის ხარჯებში, % (2025)",
+            en: "proportion of total government spending on health, % (2025)",
+            value: "7.9",
           },
           {
-            ka: "სოციალური დაცვის წილი მთლიანი ბიუჯეტის ხარჯებში, % (2024)",
-            en: "proportion of total government spending on social protection, % (2024)",
-            value: "23.8",
+            ka: "სოციალური დაცვის წილი მთლიანი ბიუჯეტის ხარჯებში, % (2025)",
+            en: "proportion of total government spending on social protection, % (2025)",
+            value: "24.9",
           },
         ];
-
         const isEN = language === "EN";
 
         return (
@@ -456,8 +455,16 @@ const MainIndicators = ({ language }) => {
 
       <div className="flex justify-center gap-3 mt-4 items-center">
         <a
-          href={language === "EN" ? "/files/indicators/main-indicators-en.xlsx" : "/files/indicators/main-indicators-ge.xlsx"}
-          download={language === "EN" ? "main-indicators-en.xlsx" : "main-indicators-ge.xlsx"}
+          href={
+            language === "EN"
+              ? "/files/indicators/main-indicators-en.xlsx"
+              : "/files/indicators/main-indicators-ge.xlsx"
+          }
+          download={
+            language === "EN"
+              ? "main-indicators-en.xlsx"
+              : "main-indicators-ge.xlsx"
+          }
           style={{
             display: "inline-flex",
             alignItems: "center",
@@ -467,20 +474,50 @@ const MainIndicators = ({ language }) => {
             cursor: "pointer",
             textDecoration: "none",
           }}
-          onClick={() => { setDownloaded(false); setTimeout(() => setDownloaded(true), 500); }}
+          onClick={() => {
+            setDownloaded(false);
+            setTimeout(() => setDownloaded(true), 500);
+          }}
         >
-          <span style={{ fontSize: "14px", color: "#fff", fontFamily: "FiraGO", fontWeight: "500", padding: "8px 16px", fontFeatureSettings: '"case" on' }}>
+          <span
+            style={{
+              fontSize: "14px",
+              color: "#fff",
+              fontFamily: "FiraGO",
+              fontWeight: "500",
+              padding: "8px 16px",
+              fontFeatureSettings: '"case" on',
+            }}
+          >
             {language === "EN" ? "Download" : "გადმოწერა"}
           </span>
-          <svg width="50" height="52" viewBox="0 0 50 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg
+            width="50"
+            height="52"
+            viewBox="0 0 50 52"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
             <rect width="50" height="52" rx="12" fill="#040571" />
-            <path d="M18.1426 33.7778H31.8574C32.147 33.7779 32.4258 33.8848 32.6373 34.077C32.8489 34.2692 32.9776 34.5323 32.9973 34.8132C33.0171 35.094 32.9264 35.3717 32.7437 35.5901C32.5609 35.8085 32.2997 35.9513 32.0129 35.9896L31.8574 36H18.1426C17.853 35.9999 17.5742 35.893 17.3627 35.7008C17.1511 35.5086 17.0224 35.2455 17.0027 34.9646C16.9829 34.6838 17.0736 34.4061 17.2563 34.1877C17.4391 33.9693 17.7003 33.8265 17.9871 33.7881L18.1426 33.7778ZM24.8446 16.0104L25 16C25.2762 16 25.543 16.0972 25.7512 16.2737C25.9593 16.4502 26.0947 16.694 26.1322 16.96L26.1429 17.1111V28.5007L29.5792 25.1615C29.773 24.9731 30.03 24.8588 30.3033 24.8392C30.5766 24.8196 30.848 24.8961 31.0681 25.0548L31.1961 25.1615C31.3898 25.3499 31.5075 25.5997 31.5276 25.8654C31.5477 26.131 31.469 26.3949 31.3058 26.6089L31.1961 26.7333L25.8077 31.9704C25.6141 32.1585 25.3576 32.273 25.0847 32.2928C24.8117 32.3127 24.5405 32.2366 24.3204 32.0785L24.1923 31.9704L18.8039 26.7333C18.5994 26.5351 18.4797 26.2689 18.4689 25.9883C18.458 25.7078 18.5568 25.4336 18.7454 25.221C18.934 25.0083 19.1984 24.873 19.4855 24.8422C19.7725 24.8114 20.061 24.8873 20.2927 25.0548L20.4208 25.1615L23.8571 28.5037V17.1111C23.8571 16.8426 23.9571 16.5832 24.1387 16.3808C24.3202 16.1785 24.5709 16.0469 24.8446 16.0104Z" fill="white" />
+            <path
+              d="M18.1426 33.7778H31.8574C32.147 33.7779 32.4258 33.8848 32.6373 34.077C32.8489 34.2692 32.9776 34.5323 32.9973 34.8132C33.0171 35.094 32.9264 35.3717 32.7437 35.5901C32.5609 35.8085 32.2997 35.9513 32.0129 35.9896L31.8574 36H18.1426C17.853 35.9999 17.5742 35.893 17.3627 35.7008C17.1511 35.5086 17.0224 35.2455 17.0027 34.9646C16.9829 34.6838 17.0736 34.4061 17.2563 34.1877C17.4391 33.9693 17.7003 33.8265 17.9871 33.7881L18.1426 33.7778ZM24.8446 16.0104L25 16C25.2762 16 25.543 16.0972 25.7512 16.2737C25.9593 16.4502 26.0947 16.694 26.1322 16.96L26.1429 17.1111V28.5007L29.5792 25.1615C29.773 24.9731 30.03 24.8588 30.3033 24.8392C30.5766 24.8196 30.848 24.8961 31.0681 25.0548L31.1961 25.1615C31.3898 25.3499 31.5075 25.5997 31.5276 25.8654C31.5477 26.131 31.469 26.3949 31.3058 26.6089L31.1961 26.7333L25.8077 31.9704C25.6141 32.1585 25.3576 32.273 25.0847 32.2928C24.8117 32.3127 24.5405 32.2366 24.3204 32.0785L24.1923 31.9704L18.8039 26.7333C18.5994 26.5351 18.4797 26.2689 18.4689 25.9883C18.458 25.7078 18.5568 25.4336 18.7454 25.221C18.934 25.0083 19.1984 24.873 19.4855 24.8422C19.7725 24.8114 20.061 24.8873 20.2927 25.0548L20.4208 25.1615L23.8571 28.5037V17.1111C23.8571 16.8426 23.9571 16.5832 24.1387 16.3808C24.3202 16.1785 24.5709 16.0469 24.8446 16.0104Z"
+              fill="white"
+            />
           </svg>
         </a>
         {downloaded && (
-          <svg width="50" height="52" viewBox="0 0 50 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg
+            width="50"
+            height="52"
+            viewBox="0 0 50 52"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
             <rect width="50" height="52" rx="15" fill="#388E3C" />
-            <path d="M31.9318 21.3551C31.4588 20.8815 30.6907 20.8818 30.2171 21.3551L22.5 29.0725L19.0701 25.6426C18.5965 25.169 17.8288 25.169 17.3552 25.6426C16.8816 26.1162 16.8816 26.8839 17.3552 27.3575L21.6424 31.6447C21.8791 31.8814 22.1894 32 22.4997 32C22.8101 32 23.1207 31.8817 23.3573 31.6447L31.9318 23.07C32.4054 22.5967 32.4054 21.8287 31.9318 21.3551Z" fill="white" />
+            <path
+              d="M31.9318 21.3551C31.4588 20.8815 30.6907 20.8818 30.2171 21.3551L22.5 29.0725L19.0701 25.6426C18.5965 25.169 17.8288 25.169 17.3552 25.6426C16.8816 26.1162 16.8816 26.8839 17.3552 27.3575L21.6424 31.6447C21.8791 31.8814 22.1894 32 22.4997 32C22.8101 32 23.1207 31.8817 23.3573 31.6447L31.9318 23.07C32.4054 22.5967 32.4054 21.8287 31.9318 21.3551Z"
+              fill="white"
+            />
           </svg>
         )}
       </div>
