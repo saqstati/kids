@@ -38,8 +38,8 @@ const defaultFilterData = [
     categories: [3],
     imageKey: "s4",
     imgWidth: 55,
-    labelGE: "მოსახლეობის 2014 წლის საყოველთაო აღწერა",
-    labelEN: "2014 GENERAL POPULATION CENSUS",
+    labelGE: "მოსახლეობის აღწერები",
+    labelEN: "Population censuses",
   },
   {
     key: "filter4",
